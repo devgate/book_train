@@ -1,0 +1,28 @@
+{
+  "name": "train-reservation-bot",
+  "version": "1.0.0",
+  "description": "SRT와 KORAIL 열차 자동 예약 프로그램",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.6.1",
+    "node-cron": "^3.0.2",
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "srt",
+    "korail",
+    "train",
+    "reservation",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
